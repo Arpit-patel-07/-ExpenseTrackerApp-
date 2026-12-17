@@ -1,0 +1,51 @@
+:root {
+  --card-radius: 0.75rem;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.card {
+  border-radius: var(--card-radius);
+}
+
+.summary-card {
+  transition: transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.summary-card:hover {
+  transform: translateY(-2px);
+}
+
+.icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.category-badge {
+  font-weight: 500;
+  font-size: 0.78rem;
+  padding: 0.35em 0.65em;
+}
+
+.table > :not(caption) > * > * {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.breakdown-bar {
+  height: 8px;
+  border-radius: 999px;
+}
+
+.btn-action {
+  padding: 0.25rem 0.5rem;
+  line-height: 1.2;
+}
